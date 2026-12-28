@@ -1,0 +1,56 @@
+# ========================================
+# CONECTA-TE BACKEND - .gitignore
+# ========================================
+
+# Logs
+logs/
+*.log
+api_errors.log
+activity.log
+
+# Composer
+vendor/
+
+# PHP
+*.cache
+*.tmp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+nul
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Ficheiros temporários
+*.bak
+*.swp
+*~
+
+# Uploads (se existir)
+uploads/
+temp/
+
+# Configuração sensível (se existir)
+config.local.php
+.env
+.env.local
+firebase-service-account.json
+
+# Windows
+ehthumbs.db
+Desktop.ini
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Chave privada do Firebase
+firebase-service-account*
